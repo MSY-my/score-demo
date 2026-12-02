@@ -6,4 +6,4 @@ A minimal project used to practise Git branches and merges.
 Each subject is scored out of 100 points.
 
 ## Pass line
-A subject is passed at 60 points.
+A subject is passed at 55 points.
